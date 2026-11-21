@@ -4,6 +4,8 @@ import { readFile, readdir } from 'node:fs/promises';
 import vm from 'node:vm';
 import { createHash } from 'node:crypto';
 import { Window } from 'happy-dom';
+import { CATALOG, SNAPSHOT } from '../page/catalog.js';
+import { RANKINGS } from '../page/rankings.js';
 
 const page = new URL('../page/', import.meta.url);
 const html = await readFile(new URL('index.html', page), 'utf8');
@@ -29,10 +31,10 @@ test('bundled page renders data and interactive boards without storage, network 
     window.document.write(html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, ''));
     await window.eval(bundle);
     const document = window.document;
-    assert.match(document.querySelector('#result-count').textContent, /614/);
+    assert.equal(document.querySelector('#result-count').textContent, `显示 40 / ${CATALOG.length.toLocaleString('zh-CN')} 个模型`);
     assert.equal(document.querySelectorAll('.model-card').length, 40);
     assert.equal(document.querySelectorAll('.recommend-board').length, 3);
-    assert.equal(document.querySelector('#snapshot-date').textContent, '2026-11-14');
+    assert.equal(document.querySelector('#snapshot-date').textContent, SNAPSHOT.fetched);
     // 单色品牌图标必须是带路径的内联 SVG，不再依赖外部 mask 请求。
     for (const prefix of ['openai/', 'moonshotai/']) {
       const svg = document.querySelector(`.board-row[data-id^="${prefix}"] svg.logo-glyph`);
@@ -46,7 +48,6 @@ test('bundled page renders data and interactive boards without storage, network 
     assert.equal(document.documentElement.dataset.msTheme, 'dark');
     assert.equal(document.querySelector('svg.logo-glyph').getAttribute('fill'), 'currentColor');
     document.querySelector('[data-theme-option="light"]').click();
-    const { CATALOG } = await import('../page/catalog.js');
     const search = document.querySelector('#search');
     for (const lab of ['openai', 'moonshotai', 'xai', 'ai21', 'inception', 'liquid', 'reflection', 'thinkingmachines', 'xiaomi']) {
       const model = CATALOG.find((m) => m.id.startsWith(`${lab}/`));
@@ -60,7 +61,7 @@ test('bundled page renders data and interactive boards without storage, network 
     document.querySelector('[data-budget-index="0"]').click();
     assert.equal(document.querySelector('[data-budget-index="0"]').getAttribute('aria-pressed'), 'true');
     document.querySelector('[data-action="show-task"][data-task="frontend"]').click();
-    assert.match(document.querySelector('#result-count').textContent, /112/);
+    assert.equal(document.querySelector('#result-count').textContent, `显示 40 / ${RANKINGS.tasks.frontend.models.length.toLocaleString('zh-CN')} 个模型`);
     document.querySelector('.board-row').click();
     assert.equal(document.querySelector('#model-modal').hidden, false);
   } finally {
