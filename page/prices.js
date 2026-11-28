@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-11-27.
+// Per-million-token input/output USD from models.dev provider prices on 2026-11-28.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "ai21/jamba-large": {"input":2,"output":8,"official":true},
@@ -13,7 +13,7 @@ export const PRICES = {
   "alibaba/qwen-max": {"input":0.345,"output":1.377,"official":true},
   "alibaba/qwen-mt-plus": {"input":0.259,"output":0.775,"official":true},
   "alibaba/qwen-plus": {"input":0.115,"output":0.287,"official":true},
-  "alibaba/qwen-turbo": {"input":0.043,"output":0.09,"official":false},
+  "alibaba/qwen-turbo": {"input":0.04347826,"output":0.08695652,"official":false},
   "alibaba/qwen-vl-max": {"input":0.23,"output":0.58,"official":false},
   "alibaba/qwen2-5-vl-72b-instruct": {"input":0.8,"output":1,"official":false},
   "alibaba/qwen2.5-7b-instruct": {"input":0.04,"output":0.1,"official":false},
@@ -222,7 +222,7 @@ export const PRICES = {
   "google/gemma-2-27b-it": {"input":0.65,"output":0.65,"official":false},
   "google/gemma-3-12b-it": {"input":0.05,"output":0.15,"official":false},
   "google/gemma-3-27b-it": {"input":0.08,"output":0.16,"official":false},
-  "google/gemma-3-4b-it": {"input":0.04,"output":0.05,"official":false},
+  "google/gemma-3-4b-it": {"input":0.04,"output":0.08,"official":false},
   "google/gemma-4-12b-it": {"input":0.045,"output":0.23,"official":false},
   "google/gemma-4-26b-a4b-it": {"input":0.15,"output":0.6,"official":true},
   "google/gemma-4-31b-it": {"input":0.14,"output":0.4,"official":false},
@@ -244,6 +244,7 @@ export const PRICES = {
   "inclusionai/ling-3.0-flash-vl": {"input":0.06,"output":0.18,"official":false},
   "inclusionai/ling-3.0-tiny": {"input":0.015,"output":0.045,"official":false},
   "inclusionai/ling-3.1-flash": {"input":0.3,"output":0.9,"official":false},
+  "inclusionai/ling-3.2-flash": {"input":0.3,"output":0.9,"official":false},
   "inclusionai/lingsante-3.1-air-vl": {"input":0.06,"output":0.18,"official":false},
   "inference-net/schematron-v2-small": {"input":0.05,"output":0.23,"official":false},
   "inference-net/schematron-v2-turbo": {"input":0.03,"output":0.15,"official":false},
@@ -282,6 +283,7 @@ export const PRICES = {
   "microsoft/wizardlm-2-8x22b": {"input":0.62,"output":0.62,"official":false},
   "mindlab/macaron-v1-tall": {"input":0.2475,"output":1.43,"official":false},
   "mindlab/macaron-v1-venti": {"input":0.825,"output":2.475,"official":false},
+  "mindlab/macaron-v1.1-venti": {"input":1.19,"output":3.74,"official":false},
   "minimax/minimax-m1-80k": {"input":0.55,"output":2.2,"official":false},
   "minimax/MiniMax-M2": {"input":0.3,"output":1.2,"official":true},
   "minimax/MiniMax-M2-Her": {"input":0.3,"output":1.2,"official":false},
@@ -318,7 +320,6 @@ export const PRICES = {
   "mistral/mistral-medium-2604": {"input":1.5,"output":7.5,"official":true},
   "mistral/mistral-medium-3": {"input":0.4,"output":2,"official":false},
   "mistral/mistral-medium-3-5": {"input":1.5,"output":7.5,"official":false},
-  "mistral/mistral-medium-3.1": {"input":0.4,"output":2,"official":false},
   "mistral/mistral-medium-latest": {"input":1.5,"output":7.5,"official":true},
   "mistral/mistral-nemo": {"input":0.029,"output":0.03,"official":false},
   "mistral/mistral-saba": {"input":0.2,"output":0.6,"official":false},
@@ -492,7 +493,7 @@ export const PRICES = {
   "thedrummer/cydonia-24b-v4.1": {"input":0.3,"output":0.5,"official":false},
   "thedrummer/skyfall-36b-v2": {"input":0.55,"output":0.8,"official":false},
   "thedrummer/unslopnemo-12b": {"input":0.4,"output":0.4,"official":false},
-  "thinkingmachines/inkling": {"input":1,"output":4.05,"official":true},
+  "thinkingmachines/inkling": {"input":1.87,"output":4.68,"official":true},
   "thinkingmachines/inkling-2-mini": {"input":0.15,"output":0.5,"official":true},
   "thinkingmachines/inkling-2-small": {"input":0.3,"output":1,"official":true},
   "thinkingmachines/inkling-small": {"input":0.58,"output":1.44,"official":true},
