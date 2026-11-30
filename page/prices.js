@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-11-29.
+// Per-million-token input/output USD from models.dev provider prices on 2026-11-30.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "ai21/jamba-large": {"input":2,"output":8,"official":true},
@@ -13,13 +13,13 @@ export const PRICES = {
   "alibaba/qwen-max": {"input":0.345,"output":1.377,"official":true},
   "alibaba/qwen-mt-plus": {"input":0.259,"output":0.775,"official":true},
   "alibaba/qwen-plus": {"input":0.115,"output":0.287,"official":true},
-  "alibaba/qwen-turbo": {"input":0.043,"output":0.09,"official":false},
+  "alibaba/qwen-turbo": {"input":0.04347826,"output":0.08695652,"official":false},
   "alibaba/qwen-vl-max": {"input":0.23,"output":0.58,"official":false},
   "alibaba/qwen2-5-vl-72b-instruct": {"input":0.8,"output":1,"official":false},
   "alibaba/qwen2.5-72b-instruct": {"input":0.36,"output":0.4,"official":false},
   "alibaba/qwen2.5-7b-instruct": {"input":0.04,"output":0.1,"official":false},
   "alibaba/qwen2.5-coder-32b-instruct": {"input":0.66,"output":1,"official":false},
-  "alibaba/qwen3-14b": {"input":0.0608,"output":0.1824,"official":false},
+  "alibaba/qwen3-14b": {"input":0.12,"output":0.24,"official":false},
   "alibaba/qwen3-235b-a22b": {"input":0.2,"output":0.8,"official":false},
   "alibaba/qwen3-235b-a22b-instruct-2507": {"input":0.09,"output":0.55,"official":false},
   "alibaba/qwen3-235b-a22b-thinking-2507": {"input":0.11,"output":0.6,"official":false},
@@ -286,7 +286,9 @@ export const PRICES = {
   "microsoft/mai-code-2-flash": {"input":0.05,"output":0.25,"official":false},
   "microsoft/phi-4": {"input":0.07,"output":0.14,"official":false},
   "microsoft/phi-4-mini": {"input":0.075,"output":0.3,"official":false},
-  "microsoft/phi-4-multimodal-instruct": {"input":0.07,"output":0.11,"official":false},
+  "microsoft/phi-4-mini-reasoning": {"input":0.075,"output":0.3,"official":false},
+  "microsoft/phi-4-multimodal-instruct": {"input":0.08,"output":0.32,"official":false},
+  "microsoft/phi-4-reasoning": {"input":0.125,"output":0.5,"official":false},
   "microsoft/wizardlm-2-8x22b": {"input":0.48,"output":0.48,"official":false},
   "mindlab/macaron-v1-tall": {"input":0.2475,"output":1.43,"official":false},
   "mindlab/macaron-v1-venti": {"input":0.825,"output":2.475,"official":false},
@@ -344,8 +346,9 @@ export const PRICES = {
   "mistral/pixtral-large-latest": {"input":2,"output":6,"official":false},
   "mistral/voxtral-mini-3b-2507": {"input":0.04,"output":0.04,"official":false},
   "mistral/voxtral-small-24b-2507": {"input":0.1,"output":0.3,"official":false},
-  "mistral/voxtral-small-latest": {"input":0.1,"output":0.4,"official":true},
+  "mistral/voxtral-small-latest": {"input":0.1,"output":0.3,"official":true},
   "mixedbread/toast-1": {"input":0.3,"output":0.72,"official":false},
+  "moondream/moondream3.1-9b-a2b": {"input":0.3,"output":2.5,"official":false},
   "moonshotai/kimi-k2": {"input":0.57,"output":2.3,"official":false},
   "moonshotai/kimi-k2-0905": {"input":0.6,"output":2.5,"official":false},
   "moonshotai/kimi-k2-instruct": {"input":0.57,"output":2.3,"official":false},
@@ -558,6 +561,6 @@ export const PRICES = {
   "zhipuai/glm-5.3": {"input":1.19516,"output":4.18306,"official":true},
   "zhipuai/glm-5.3-flash": {"input":0.11952,"output":0.41831,"official":true},
   "zhipuai/glm-5.3-flashx-legal": {"input":0.29943,"output":1.04801,"official":true},
-  "zhipuai/glm-5.4": {"input":1.19773,"output":4.192057,"official":false},
+  "zhipuai/glm-5.4": {"input":0.4286,"output":4.29,"official":false},
   "zhipuai/glm-5v-turbo": {"input":0.74698,"output":3.28669,"official":true}
 };
