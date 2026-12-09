@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-12-08.
+// Per-million-token input/output USD from models.dev provider prices on 2026-12-09.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "aion-labs/aion-2.0": {"input":0.8,"output":1.6,"official":false},
@@ -63,7 +63,7 @@ export const PRICES = {
   "alibaba/qwen3.7-plus": {"input":0.2208,"output":0.8808,"official":true},
   "alibaba/qwen3.8-2.4t-a95b": {"input":2,"output":6,"official":false},
   "alibaba/qwen3.8-27b": {"input":0.45,"output":3.2,"official":false},
-  "alibaba/qwen3.8-flash": {"input":0.11875,"output":0.40073,"official":true},
+  "alibaba/qwen3.8-flash": {"input":0.113,"output":0.382,"official":true},
   "alibaba/qwen3.8-flash-next": {"input":0.2,"output":0.5,"official":false},
   "alibaba/qwen3.8-max": {"input":1.77744,"output":5.33231,"official":true},
   "alibaba/qwen3.8-max-0902": {"input":2,"output":6,"official":false},
@@ -80,10 +80,9 @@ export const PRICES = {
   "amazon/nova-lite-v1": {"input":0.06,"output":0.24,"official":false},
   "amazon/nova-micro": {"input":0.035,"output":0.14,"official":false},
   "amazon/nova-micro-v1": {"input":0.035,"output":0.14,"official":false},
-  "amazon/nova-premier": {"input":2.5,"output":12.5,"official":false},
   "amazon/nova-pro": {"input":0.8,"output":3.2,"official":false},
   "amazon/nova-pro-v1": {"input":0.8,"output":3.2,"official":false},
-  "anthracite-org/magnum-v4-72b": {"input":2.5,"output":5,"official":false},
+  "anthracite-org/magnum-v4-72b": {"input":2.65,"output":5.3,"official":false},
   "anthropic/claude-3-5-haiku-20241022": {"input":0.8,"output":4,"official":false},
   "anthropic/claude-3-5-sonnet-20241022": {"input":2.6,"output":13,"official":false},
   "anthropic/claude-3-7-sonnet-20250219": {"input":2.6,"output":13,"official":false},
@@ -513,7 +512,7 @@ export const PRICES = {
   "trendyol/asure-12b": {"input":0.1,"output":0.5,"official":false},
   "unbiased/pareto": {"input":0.8,"output":3.2,"official":true},
   "unbiased/pareto-26.10": {"input":0.8,"output":3.2,"official":true},
-  "undi95/remm-slerp-l2-13b": {"input":0.3,"output":0.5,"official":false},
+  "upstage/solar-mini-4-5": {"input":0.1,"output":0.4,"official":true},
   "upstage/solar-mini4": {"input":0.1,"output":0.4,"official":true},
   "upstage/solar-pro4": {"input":0.3,"output":1.2,"official":true},
   "vispark/vision-large": {"input":7.37,"output":22.11,"official":true},
