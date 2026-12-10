@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-12-09.
+// Per-million-token input/output USD from models.dev provider prices on 2026-12-10.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "aion-labs/aion-2.0": {"input":0.8,"output":1.6,"official":false},
@@ -24,7 +24,7 @@ export const PRICES = {
   "alibaba/qwen3-30b-a3b-instruct-2507": {"input":0.1,"output":0.3,"official":false},
   "alibaba/qwen3-32b": {"input":0.08,"output":0.28,"official":false},
   "alibaba/qwen3-8b": {"input":0.06,"output":0.06,"official":false},
-  "alibaba/qwen3-coder-30b-a3b-instruct": {"input":0.07,"output":0.28,"official":false},
+  "alibaba/qwen3-coder-30b-a3b-instruct": {"input":0.15,"output":0.6,"official":false},
   "alibaba/qwen3-coder-480b-a35b-instruct": {"input":0.3,"output":1,"official":false},
   "alibaba/qwen3-coder-flash": {"input":0.144,"output":0.574,"official":true},
   "alibaba/qwen3-coder-next": {"input":0.12,"output":0.8,"official":false},
@@ -272,6 +272,7 @@ export const PRICES = {
   "meta/llama-prompt-guard-2-22m": {"input":0.03,"output":0.03,"official":false},
   "meta/llama-prompt-guard-2-86m": {"input":0.04,"output":0.04,"official":false},
   "meta/muse-ember-1.0": {"input":0.1,"output":0.5,"official":true},
+  "meta/muse-ember-1.1": {"input":0.07,"output":0.35,"official":true},
   "meta/muse-glimmer-30b": {"input":0.3,"output":1.2,"official":false},
   "meta/muse-spark-1.1": {"input":1.25,"output":4.25,"official":true},
   "meta/muse-spark-1.2": {"input":1.25,"output":4.25,"official":true},
@@ -504,10 +505,10 @@ export const PRICES = {
   "thedrummer/cydonia-24b-v4.1": {"input":0.3,"output":0.5,"official":false},
   "thedrummer/skyfall-36b-v2": {"input":0.55,"output":0.8,"official":false},
   "thedrummer/unslopnemo-12b": {"input":0.4,"output":0.4,"official":false},
-  "thinkingmachines/inkling": {"input":1.87,"output":4.68,"official":true},
+  "thinkingmachines/inkling": {"input":1,"output":4.05,"official":true},
   "thinkingmachines/inkling-2-mini": {"input":0.15,"output":0.5,"official":true},
   "thinkingmachines/inkling-2-small": {"input":0.3,"output":1,"official":true},
-  "thinkingmachines/inkling-small": {"input":0.3,"output":1.2,"official":true},
+  "thinkingmachines/inkling-small": {"input":0.58,"output":1.44,"official":true},
   "tngtech/deepseek-tng-r1t2-chimera": {"input":1,"output":2.625,"official":false},
   "trendyol/asure-12b": {"input":0.1,"output":0.5,"official":false},
   "unbiased/pareto": {"input":0.8,"output":3.2,"official":true},
