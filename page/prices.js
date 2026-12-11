@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-12-10.
+// Per-million-token input/output USD from models.dev provider prices on 2026-12-11.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "aion-labs/aion-2.0": {"input":0.8,"output":1.6,"official":false},
@@ -223,7 +223,7 @@ export const PRICES = {
   "google/gemma-2-27b-it": {"input":0.65,"output":0.65,"official":false},
   "google/gemma-3-12b-it": {"input":0.05,"output":0.15,"official":false},
   "google/gemma-3-27b-it": {"input":0.08,"output":0.16,"official":false},
-  "google/gemma-3-4b-it": {"input":0.04,"output":0.05,"official":false},
+  "google/gemma-3-4b-it": {"input":0.05,"output":0.1,"official":false},
   "google/gemma-4-12b-it": {"input":0.045,"output":0.23,"official":false},
   "google/gemma-4-26b-a4b-it": {"input":0.15,"output":0.6,"official":true},
   "google/gemma-4-31b-it": {"input":0.14,"output":0.4,"official":false},
@@ -245,6 +245,7 @@ export const PRICES = {
   "inclusionai/ling-3.0-flash-vl": {"input":0.06,"output":0.18,"official":false},
   "inclusionai/ling-3.1-flash": {"input":0.3,"output":0.9,"official":false},
   "inclusionai/ling-3.1-flash-1019": {"input":0.3,"output":0.9,"official":false},
+  "inclusionai/ling-3.2-air": {"input":0.5,"output":1,"official":false},
   "inclusionai/ling-3.2-flash": {"input":0.3,"output":0.9,"official":false},
   "inclusionai/lingsante-3.1-air-vl": {"input":0.12,"output":0.36,"official":false},
   "inference-net/schematron-v2-small": {"input":0.05,"output":0.23,"official":false},
@@ -256,7 +257,6 @@ export const PRICES = {
   "mancer/weaver": {"input":0.7935,"output":1.058,"official":false},
   "meituan/longcat-2.0": {"input":0.3,"output":1.2,"official":false},
   "meituan/longcat-2.5": {"input":0.3,"output":1.2,"official":false},
-  "meituan/longcat-2.5-preview": {"input":0.7875,"output":3.0975,"official":false},
   "meragpt/restyler-1": {"input":0.04,"output":0.16,"official":true},
   "meta/llama-3.1-70b-instruct": {"input":0.72,"output":0.72,"official":false},
   "meta/llama-3.1-8b-instruct": {"input":0.02,"output":0.04,"official":false},
@@ -372,7 +372,7 @@ export const PRICES = {
   "nvidia/nemotron-3-super-120b-a12b": {"input":0.075,"output":0.4,"official":false},
   "nvidia/nemotron-3-ultra-550b-a55b": {"input":0.5,"output":2.2,"official":false},
   "nvidia/nemotron-3.5-content-safety": {"input":0.05,"output":0.15,"official":false},
-  "nvidia/nemotron-3.5-lightning": {"input":0.06,"output":0.16,"official":false},
+  "nvidia/nemotron-3.5-lightning": {"input":0.05,"output":0.2,"official":false},
   "nvidia/nemotron-3.5-super-120b-a12b": {"input":0.2,"output":0.5,"official":false},
   "nvidia/nemotron-3.5-super-vl-120b-a12b": {"input":0.15,"output":0.5,"official":false},
   "nvidia/nemotron-nano-12b-v2-vl": {"input":0.2,"output":0.6,"official":false},
