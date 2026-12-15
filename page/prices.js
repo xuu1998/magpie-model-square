@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-12-13.
+// Per-million-token input/output USD from models.dev provider prices on 2026-12-15.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "aion-labs/aion-2.0": {"input":0.8,"output":1.6,"official":false},
@@ -62,7 +62,7 @@ export const PRICES = {
   "alibaba/qwen3.7-max": {"input":1.65,"output":4.951,"official":true},
   "alibaba/qwen3.7-plus": {"input":0.2208,"output":0.8808,"official":true},
   "alibaba/qwen3.8-2.4t-a95b": {"input":2,"output":6,"official":false},
-  "alibaba/qwen3.8-27b": {"input":0.4,"output":3,"official":false},
+  "alibaba/qwen3.8-27b": {"input":0.45,"output":3.2,"official":false},
   "alibaba/qwen3.8-flash": {"input":0.113,"output":0.382,"official":true},
   "alibaba/qwen3.8-flash-next": {"input":0.2,"output":0.5,"official":false},
   "alibaba/qwen3.8-max": {"input":1.77744,"output":5.33231,"official":true},
@@ -171,7 +171,8 @@ export const PRICES = {
   "deepseek/deepseek-v4-pro-0423": {"input":1.65,"output":3.3,"official":false},
   "deepseek/deepseek-v4-pro-0813": {"input":0.66,"output":1.98,"official":true},
   "deepseek/deepseek-v4.1-flash": {"input":0.3,"output":1.2,"official":false},
-  "deepseek/deepseek-v4.1-flash-1017": {"input":0.15,"output":0.6,"official":true},
+  "deepseek/deepseek-v4.1-flash-1017": {"input":0.3,"output":1.2,"official":false},
+  "deepseek/deepseek-v4.1-flash-1214": {"input":0.15,"output":0.6,"official":true},
   "elorian-labs/glimpse-1.0": {"input":0.6,"output":3,"official":false},
   "fireworks/ember-1": {"input":3,"output":15,"official":false},
   "gnani/evon-v3.5": {"input":0.15055523,"output":0.59146698,"official":true},
@@ -301,6 +302,7 @@ export const PRICES = {
   "minimax/MiniMax-M3": {"input":0.3,"output":1.2,"official":true},
   "minimax/MiniMax-M3.1-Flash": {"input":0.15,"output":0.6,"official":true},
   "minimax/MiniMax-M4": {"input":0.8,"output":3.1,"official":true},
+  "minimax/MiniMax-M4-Highspeed": {"input":1.6,"output":6.2,"official":true},
   "mistral/codestral-2508": {"input":0.3,"output":0.9,"official":true},
   "mistral/codestral-latest": {"input":0.3,"output":0.9,"official":true},
   "mistral/devstral-2512": {"input":0.4,"output":2,"official":false},
@@ -464,7 +466,7 @@ export const PRICES = {
   "quiverai/arrow-2": {"input":4,"output":20,"official":false},
   "quiverai/arrow-2-telos": {"input":6,"output":30,"official":false},
   "radixark/daisyrose-27b": {"input":0.15,"output":1.875,"official":false},
-  "reflection/beam-1.0-501b-a23b": {"input":0.4,"output":1.2,"official":false},
+  "reflection/beam-1.0-501b-a23b": {"input":0.25,"output":1,"official":false},
   "rekaai/reka-edge": {"input":0.1,"output":0.1,"official":false},
   "rekaai/reka-flash-3": {"input":0.1,"output":0.2,"official":false},
   "relace/relace-apply-3": {"input":0.85,"output":1.25,"official":false},
