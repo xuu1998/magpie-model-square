@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-12-26.
+// Per-million-token input/output USD from models.dev provider prices on 2026-12-27.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "abacusai/smaug-flash": {"input":0.1,"output":0.4,"official":false},
@@ -259,6 +259,7 @@ export const PRICES = {
   "inclusionai/ling-3.1-flash-1019": {"input":0.3,"output":0.9,"official":false},
   "inclusionai/ling-3.2-air": {"input":0.5,"output":1,"official":false},
   "inclusionai/ling-3.2-flash": {"input":0.3,"output":0.9,"official":false},
+  "inclusionai/ling-3.3-flash": {"input":0.3,"output":0.9,"official":false},
   "inclusionai/lingsante-3.1-air-vl": {"input":0.12,"output":0.36,"official":false},
   "inference-net/schematron-v2-small": {"input":0.05,"output":0.23,"official":false},
   "inference-net/schematron-v2-turbo": {"input":0.03,"output":0.15,"official":false},
@@ -578,6 +579,7 @@ export const PRICES = {
   "zhipuai/glm-4.5v": {"input":0.29879,"output":0.89637,"official":true},
   "zhipuai/glm-4.6": {"input":0.6,"output":2.2,"official":true},
   "zhipuai/glm-4.6v": {"input":0.1494,"output":0.44819,"official":true},
+  "zhipuai/glm-4.6v-flash": {"input":0.0218,"output":0.2184,"official":false},
   "zhipuai/glm-4.7": {"input":0.44819,"output":2.09153,"official":true},
   "zhipuai/glm-4.7-flash": {"input":0.07,"output":0.4,"official":false},
   "zhipuai/glm-4.7-flashx": {"input":0.07,"output":0.4,"official":true},
