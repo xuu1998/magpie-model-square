@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-12-27.
+// Per-million-token input/output USD from models.dev provider prices on 2026-12-28.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "abacusai/smaug-flash": {"input":0.1,"output":0.4,"official":false},
@@ -31,7 +31,7 @@ export const PRICES = {
   "alibaba/qwen3-coder-30b-a3b-instruct": {"input":0.15,"output":0.6,"official":false},
   "alibaba/qwen3-coder-480b-a35b-instruct": {"input":0.3,"output":1,"official":false},
   "alibaba/qwen3-coder-flash": {"input":0.144,"output":0.574,"official":true},
-  "alibaba/qwen3-coder-next": {"input":0.5,"output":1.2,"official":false},
+  "alibaba/qwen3-coder-next": {"input":0.11,"output":0.8,"official":false},
   "alibaba/qwen3-coder-plus": {"input":0.574,"output":2.294,"official":false},
   "alibaba/qwen3-embedding-8b": {"input":0.01,"output":0,"official":false},
   "alibaba/qwen3-max": {"input":0.359,"output":1.434,"official":false},
@@ -50,7 +50,7 @@ export const PRICES = {
   "alibaba/qwen3.5-35b-a3b": {"input":0.059887,"output":0.479092,"official":true},
   "alibaba/qwen3.5-397b-a17b": {"input":0.172,"output":1.032,"official":true},
   "alibaba/qwen3.5-4b": {"input":0.04,"output":0.07,"official":false},
-  "alibaba/qwen3.5-9b": {"input":0.085,"output":0.125,"official":false},
+  "alibaba/qwen3.5-9b": {"input":0.1,"output":0.15,"official":false},
   "alibaba/qwen3.5-flash": {"input":0.029,"output":0.287,"official":true},
   "alibaba/qwen3.5-omni-flash": {"input":0.32931,"output":1.99083,"official":true},
   "alibaba/qwen3.5-omni-plus": {"input":1.047805,"output":5.987459,"official":true},
@@ -527,7 +527,7 @@ export const PRICES = {
   "tencent/hy4": {"input":0.834,"output":2.501,"official":false},
   "tencent/hy4-flash": {"input":0.07,"output":0.281,"official":false},
   "tencent/hy4-preview": {"input":0.834,"output":2.501,"official":false},
-  "tencent/hy4.1-flash": {"input":0.07,"output":0.281,"official":false},
+  "tencent/hy4.1-flash": {"input":0.056,"output":0.2248,"official":false},
   "thedrummer/cydonia-24b-v4.1": {"input":0.3,"output":0.5,"official":false},
   "thedrummer/skyfall-36b-v2": {"input":0.55,"output":0.8,"official":false},
   "thedrummer/unslopnemo-12b": {"input":0.4,"output":0.4,"official":false},
@@ -579,7 +579,7 @@ export const PRICES = {
   "zhipuai/glm-4.5v": {"input":0.29879,"output":0.89637,"official":true},
   "zhipuai/glm-4.6": {"input":0.6,"output":2.2,"official":true},
   "zhipuai/glm-4.6v": {"input":0.1494,"output":0.44819,"official":true},
-  "zhipuai/glm-4.6v-flash": {"input":0.0218,"output":0.2184,"official":false},
+  "zhipuai/glm-4.6v-flash": {"input":0.04,"output":0.4,"official":false},
   "zhipuai/glm-4.7": {"input":0.44819,"output":2.09153,"official":true},
   "zhipuai/glm-4.7-flash": {"input":0.07,"output":0.4,"official":false},
   "zhipuai/glm-4.7-flashx": {"input":0.07,"output":0.4,"official":true},
