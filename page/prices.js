@@ -1,4 +1,4 @@
-// Per-million-token input/output USD from models.dev provider prices on 2026-12-28.
+// Per-million-token input/output USD from models.dev provider prices on 2026-12-29.
 // official true means a nonzero price from the model vendor; false means the most common other interface price.
 export const PRICES = {
   "abacusai/smaug-flash": {"input":0.1,"output":0.4,"official":false},
@@ -25,7 +25,7 @@ export const PRICES = {
   "alibaba/qwen3-235b-a22b-instruct-2507": {"input":0.09,"output":0.55,"official":false},
   "alibaba/qwen3-235b-a22b-thinking-2507": {"input":0.2,"output":0.6,"official":false},
   "alibaba/qwen3-30b-a3b": {"input":0.12,"output":0.5,"official":false},
-  "alibaba/qwen3-30b-a3b-instruct-2507": {"input":0.1,"output":0.3,"official":false},
+  "alibaba/qwen3-30b-a3b-instruct-2507": {"input":0.09,"output":0.3,"official":false},
   "alibaba/qwen3-32b": {"input":0.08,"output":0.28,"official":false},
   "alibaba/qwen3-8b": {"input":0.06,"output":0.06,"official":false},
   "alibaba/qwen3-coder-30b-a3b-instruct": {"input":0.15,"output":0.6,"official":false},
@@ -144,7 +144,7 @@ export const PRICES = {
   "bytedance-seed/seed-evolving": {"input":0.44765,"output":2.23823,"official":false},
   "bytedance-seed/seed-translation": {"input":0.17989,"output":0.53966,"official":false},
   "bytedance-seed/ui-tars-1.5-7b": {"input":0.1,"output":0.2,"official":false},
-  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {"input":0.1,"output":0.45,"official":false},
+  "cognitivecomputations/dolphin-mistral-24b-venice-edition": {"input":0.2,"output":0.9,"official":false},
   "cohere/c4ai-aya-expanse-32b": {"input":0.5,"output":1.5,"official":true},
   "cohere/command-a": {"input":2.5,"output":10,"official":false},
   "cohere/command-a-03-2025": {"input":2.5,"output":10,"official":true},
@@ -198,7 +198,6 @@ export const PRICES = {
   "google/gemini-2.5-flash-lite-preview-09-2025": {"input":0.1,"output":0.4,"official":false},
   "google/gemini-2.5-flash-tts": {"input":0.5,"output":10,"official":true},
   "google/gemini-2.5-pro": {"input":1.5,"output":7.5,"official":true},
-  "google/gemini-2.5-pro-preview": {"input":1.25,"output":10,"official":false},
   "google/gemini-2.5-pro-tts": {"input":1,"output":20,"official":true},
   "google/gemini-3-flash-preview": {"input":0.5,"output":3,"official":true},
   "google/gemini-3-pro-image": {"input":2,"output":12,"official":true},
@@ -373,7 +372,7 @@ export const PRICES = {
   "moonshotai/kimi-k3": {"input":3,"output":15,"official":true},
   "moonshotai/kimi-k3.1-pro": {"input":2,"output":10,"official":true},
   "moonshotai/kimi-k3.1-pro-highspeed": {"input":4,"output":20,"official":true},
-  "moonshotai/kimi-k3.2-flash": {"input":0.3,"output":1.2,"official":false},
+  "moonshotai/kimi-k3.2-flash": {"input":0.3,"output":1.2,"official":true},
   "morph/morph-v3-fast": {"input":0.8,"output":1.2,"official":true},
   "morph/morph-v3-large": {"input":0.9,"output":1.9,"official":true},
   "motif-technologies/motif-3": {"input":0.3,"output":1.2,"official":false},
@@ -390,7 +389,7 @@ export const PRICES = {
   "nvidia/nemotron-3.5-content-safety": {"input":0.05,"output":0.15,"official":false},
   "nvidia/nemotron-3.5-lightning": {"input":0.06,"output":0.16,"official":false},
   "nvidia/nemotron-3.5-super-120b-a12b": {"input":0.2,"output":0.5,"official":false},
-  "nvidia/nemotron-3.5-super-vl-120b-a12b": {"input":0.15,"output":0.5,"official":false},
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {"input":0.2,"output":0.5,"official":false},
   "nvidia/nemotron-nano-12b-v2-vl": {"input":0.2,"output":0.6,"official":false},
   "nvidia/nemotron-nano-9b-v2": {"input":0.06,"output":0.23,"official":false},
   "openai/gpt-3.5-turbo": {"input":0.5,"output":1.5,"official":false},
@@ -579,7 +578,7 @@ export const PRICES = {
   "zhipuai/glm-4.5v": {"input":0.29879,"output":0.89637,"official":true},
   "zhipuai/glm-4.6": {"input":0.6,"output":2.2,"official":true},
   "zhipuai/glm-4.6v": {"input":0.1494,"output":0.44819,"official":true},
-  "zhipuai/glm-4.6v-flash": {"input":0.04,"output":0.4,"official":false},
+  "zhipuai/glm-4.6v-flash": {"input":0.0218,"output":0.2184,"official":false},
   "zhipuai/glm-4.7": {"input":0.44819,"output":2.09153,"official":true},
   "zhipuai/glm-4.7-flash": {"input":0.07,"output":0.4,"official":false},
   "zhipuai/glm-4.7-flashx": {"input":0.07,"output":0.4,"official":true},
